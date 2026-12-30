@@ -34,9 +34,9 @@ A private AI memory assistant for Mac. It records and transcribes English, Hindi
 
 `Python` `mlx-whisper` `Ollama` `sqlite-vec` `Swift` `React`
 
-### 🛠️ [Learning_Agent](https://github.com/harshitduttshukla/Learning_Agent)
+### 🛠️ [Applied AI Journey](https://github.com/harshitduttshukla/applied-ai-journey)
 
-A small tool-calling agent written without a framework, to show how LLM function calling works.
+My public learning log, with code and notes for each week. It starts with a [tool-calling agent](https://github.com/harshitduttshukla/applied-ai-journey/tree/main/00-tool-calling-agent) written without a framework.
 
 `Python` `OpenAI SDK` `OpenRouter`
 
